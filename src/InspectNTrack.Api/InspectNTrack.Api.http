@@ -1,0 +1,15 @@
+@InspectNTrack.Api_HostAddress = http://localhost:5039
+
+### All overdue inspections
+GET {{InspectNTrack.Api_HostAddress}}/api/inspections/overdue
+Accept: application/json
+
+### Filter by site
+GET {{InspectNTrack.Api_HostAddress}}/api/inspections/overdue?siteId=1
+Accept: application/json
+
+### Filter by site and minimum days overdue
+GET {{InspectNTrack.Api_HostAddress}}/api/inspections/overdue?siteId=2&minDaysOverdue=20
+Accept: application/json
+
+###
